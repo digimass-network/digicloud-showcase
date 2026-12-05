@@ -18,6 +18,12 @@ A native file manager project that explores browsing and transferring files thro
 
 A packaged Mac app and mobile implementation records are present. The documented tests cover a local development gateway.
 
+## Product view
+
+![iOS development library containing synthetic test files](assets/library.webp)
+
+iOS development library containing synthetic test files.
+
 ## Roadmap
 
 Production identity and device-to-device acceptance are release checkpoints.
